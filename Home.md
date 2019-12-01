@@ -8,7 +8,7 @@ Now that we have a stable non-linear model (11/30/19), here are the things we wa
 2. integral diagnostics
    We want to monitor kinetic and potential energy, and also tracer mean and standard deviation
 
-3. pass grid to MG
+3. pass grid to MG (DONE)
    To drop the assumption that dx=dy=dz=1.
 
 4. vorticity and BC
