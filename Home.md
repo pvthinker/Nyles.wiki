@@ -14,8 +14,8 @@ Now that we have a stable non-linear model (11/30/19), here are the things we wa
 4. **vorticity and BC**
    Carefully handle the BC (i=-1, j=-1) in fortran_vorticity.f90. So far it's set to 0, which is wrong.
 
-5. add forcing on tracer
+5. **add forcing on tracer**
    We want to do Raleigh Benard convection in 3D.
  
-6. full domain decomposition
-   Once the channel works this shouldn't be long to do. The main piece is to implement the glue/split in MG
+6. **full domain decomposition**
+   Once the channel works this shouldn't be long to do. The main piece is to implement the glue/split in MG.  We can test Nyles on bigger grids, O(32**3) is cool but we definitely want to have results at larger resolution.
